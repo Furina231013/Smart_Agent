@@ -1,1 +1,4 @@
-Minimalistic template for using TypeScript with Node.js and ESM.
+```
+pnpm install
+pnpm add dotenv openai @modelcontextprotocol/sdk chalk**
+```
